@@ -2784,5 +2784,47 @@
   "url": "https://live.aucor.com/lots/view/4-NTCC4T/2020-volkswagen-tiguan-allspace-20-tsi-hline-4mot-dsg-162kw",
   "region": "Eastern Cape",
   "condition": null
+ },
+ {
+  "source": "aucor",
+  "make": "Nissan",
+  "model": "Almera",
+  "year": 2021,
+  "km": null,
+  "price": 75000.0,
+  "kind": "hammer",
+  "date": "2026-11-30",
+  "title": "2021 NISSAN ALMERA 1.5 ACENTA M/T",
+  "url": "https://live.aucor.com/lots/view/4-NW8SP4/2021-nissan-almera-15-acenta-mt",
+  "region": "Gauteng",
+  "condition": "accident damaged"
+ },
+ {
+  "source": "aucor",
+  "make": "Hyundai",
+  "model": "H100",
+  "year": 2019,
+  "km": null,
+  "price": 67000.0,
+  "kind": "hammer",
+  "date": "2026-11-30",
+  "title": "2019 HYUNDAI H100 2.6D F/C D/S M/T",
+  "url": "https://live.aucor.com/lots/view/4-NW8SQV/2019-hyundai-h100-26d-fc-ds-mt",
+  "region": "Gauteng",
+  "condition": null
+ },
+ {
+  "source": "aucor",
+  "make": "Volkswagen",
+  "model": "Tiguan",
+  "year": 2019,
+  "km": null,
+  "price": 106000.0,
+  "kind": "hammer",
+  "date": "2026-11-30",
+  "title": "2019 VW TIGUAN 1.4 TSI COMFORTLINE DSG (110KW)",
+  "url": "https://live.aucor.com/lots/view/4-NW8SQ8/2019-vw-tiguan-14-tsi-comfortline-dsg-110kw",
+  "region": "Gauteng",
+  "condition": "accident damaged, engine issue, cracked windscreen"
  }
 ]
